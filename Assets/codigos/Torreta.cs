@@ -142,7 +142,7 @@ public class Torreta : MonoBehaviour
     }
     private void Atirar()
     {
-        Anim.SetBool("attk", true);
+        Anim.SetTrigger("attk");
         GameObject balaobj = Instantiate(PrefabBala, PontaDaArma.position, Quaternion.identity);
         Bala balacodigo = balaobj.GetComponent<Bala>();
         balacodigo.MarcarAlvo(Alvo);

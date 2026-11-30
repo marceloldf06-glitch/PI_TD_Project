@@ -132,7 +132,7 @@ ScriptedImporter:
       y: 4
       width: 31
       height: 44
-    spriteID: ad9a431f9c337534c8405acc988393c3
+    spriteID: b73536027ed08a74989c61426865116c
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -157,7 +157,7 @@ ScriptedImporter:
         y: 1
         width: 31
         height: 44
-      spriteId: ad9a431f9c337534c8405acc988393c3
+      spriteId: b73536027ed08a74989c61426865116c
     linkedCells: []
     parentIndex: -1
   platformSettings: []
