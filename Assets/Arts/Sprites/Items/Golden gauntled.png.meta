@@ -156,7 +156,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Golden gauntled_0: 5561527620949110197
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

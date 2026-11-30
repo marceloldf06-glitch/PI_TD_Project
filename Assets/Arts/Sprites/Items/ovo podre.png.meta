@@ -156,7 +156,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      ovo podre_0: -7895814171683754983
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

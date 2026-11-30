@@ -243,17 +243,16 @@ public class menu : MonoBehaviour
     }
     public void comprabau()
     {
-        if (!botaochest.text.Equals("Acabou os items") && !botaochest.text.Equals("Inventario Cheio")) {
-            if (valoratualbau >= manager.main.moedas)
-            {
+        if (botaochest.text.Equals("Abrir Bau")){
+            if (valoratualbau > manager.main.moedas) return;
+            manager.main.gastarDinheiro(valoratualbau);
                 manager.main.baus++;
-                if (valoratualbau < 2000)
+                if (valoratualbau < 5000)
                 {
-                    valoratualbau += 250;
+                    valoratualbau += 500;
                 }
                 valorBau.text = "Preco : " + valoratualbau.ToString();
-            }
+            Debug.Log("3");
         }
     }
-
 }

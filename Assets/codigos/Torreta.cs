@@ -20,6 +20,7 @@ public class Torreta : MonoBehaviour
     [SerializeField] private GameObject PrefabBala;
     [SerializeField] private Transform PontaDaArma;
     [SerializeField] private GameObject btnperso;
+    [SerializeField] Animator Anim;
 
     [Header("Atributos")]
     [SerializeField] private TorretaStatus[] Levels;
@@ -141,7 +142,7 @@ public class Torreta : MonoBehaviour
     }
     private void Atirar()
     {
-        
+        Anim.SetBool("attk", true);
         GameObject balaobj = Instantiate(PrefabBala, PontaDaArma.position, Quaternion.identity);
         Bala balacodigo = balaobj.GetComponent<Bala>();
         balacodigo.MarcarAlvo(Alvo);
@@ -159,6 +160,7 @@ public class Torreta : MonoBehaviour
         balacodigo.pegardot(dotDMG, dotDur);
         balacodigo.pegarback(knockback);
         Alvo = null;
+        
     }
     private void AcharAlvo()
     {

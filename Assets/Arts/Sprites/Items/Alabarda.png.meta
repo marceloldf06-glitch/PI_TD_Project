@@ -156,7 +156,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Alabarda_0: -7468185602417514453
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -372,7 +372,17 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      inimigo_0: 2677033259279401805
+      inimigo_1: -3358302023078612308
+      inimigo_2: -3974494558276369334
+      inimigo_3: 4972334764476158160
+      inimigo_4: -3057092614485139441
+      inimigo_5: -7144959961201360987
+      inimigo_6: -1875764594480957105
+      inimigo_7: 8600907340633810426
+      inimigo_8: -7747641014055079535
+      inimigo_9: 5521424272120887092
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

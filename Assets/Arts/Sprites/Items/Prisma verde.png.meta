@@ -156,7 +156,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Prisma verde_0: 1448408121852258584
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

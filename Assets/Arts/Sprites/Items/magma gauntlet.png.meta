@@ -156,7 +156,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      magma gauntlet_0: 4935404721241821605
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
