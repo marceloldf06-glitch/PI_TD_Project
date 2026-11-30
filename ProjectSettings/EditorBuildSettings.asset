@@ -17,5 +17,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Fase 1.unity
     guid: 67592bda230e015418d51d12625cad30
+  - enabled: 1
+    path: Assets/Scenes/Fase 2.unity
+    guid: 9eb50a87806a7ef48a8fe4d36fe60885
+  - enabled: 1
+    path: Assets/Scenes/Fase 3.unity
+    guid: c4f12b3a0c001414cacddf94042ab64b
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
