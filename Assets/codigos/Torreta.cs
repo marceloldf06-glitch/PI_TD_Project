@@ -15,7 +15,7 @@ using UnityEngine.UI;
 public class Torreta : MonoBehaviour
 {
     [Header("Referencias")]
-    [SerializeField] private Transform pontoDeRotacaoDaTorreta;
+    
     [SerializeField] private LayerMask Emascara;
     [SerializeField] private GameObject PrefabBala;
     [SerializeField] private Transform PontaDaArma;
@@ -24,7 +24,6 @@ public class Torreta : MonoBehaviour
 
     [Header("Atributos")]
     [SerializeField] private TorretaStatus[] Levels;
-    [SerializeField] private float velRotacao = 5f;
     [SerializeField] private int numperso;
 
     [Header("Dx td bunito")]
@@ -122,7 +121,6 @@ public class Torreta : MonoBehaviour
             AcharAlvo();
             return;
         }
-        RotacionarAteAlvo();
         if (!ChecarAlvoEmRange())
         {
             Alvo = null;    
@@ -178,15 +176,6 @@ public class Torreta : MonoBehaviour
     {
         return Vector2.Distance(Alvo.position, transform.position) <= Range;
     }
-    private void RotacionarAteAlvo()
-    {
-        float angulo = Mathf.Atan2(Alvo.position.y - transform.position.y,
-        Alvo.position.x - transform.position.x) * Mathf.Rad2Deg - 90f ;
-
-        Quaternion RotacaoAlvo = Quaternion.Euler(new Vector3(0f, 0f, angulo));
-        pontoDeRotacaoDaTorreta.rotation = Quaternion.RotateTowards(pontoDeRotacaoDaTorreta.rotation, RotacaoAlvo, velRotacao * Time.deltaTime);
-    }
-
     public void switchupgrade()
     {
         Animup.SetBool("MenuUpAbre", MenuManager.main.upab);

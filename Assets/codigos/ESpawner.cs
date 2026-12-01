@@ -19,6 +19,7 @@ public class ESpawner : MonoBehaviour
     [SerializeField] private float escalaDeDificuldade = 0.75f;
     [SerializeField] private float EporSegundoMax = 10f;
     [SerializeField] private float wavemax = 10;
+    [SerializeField] private int fase = 2;
 
     [Header("Eventos")]
     public static UnityEvent emEDestruido = new UnityEvent();
@@ -103,7 +104,7 @@ public class ESpawner : MonoBehaviour
         if (WaveAtual == wavemax)
         {
             fasesliberadas.Instance.completar();
-            SceneManager.LoadScene(2);
+            SceneManager.LoadScene(fase);
         }
         else
         {

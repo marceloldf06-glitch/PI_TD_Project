@@ -18,6 +18,8 @@ public class manager : MonoBehaviour
     public int moedas;
     public int moedas_iniciais = 100;
     public int baus = 0;
+
+    public int fase_morte;
     private void Update()
     {
         if(vida <= 0 )
