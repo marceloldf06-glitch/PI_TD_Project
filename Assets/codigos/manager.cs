@@ -19,12 +19,13 @@ public class manager : MonoBehaviour
     public int moedas_iniciais = 100;
     public int baus = 0;
 
-    public int fase_morte;
+    public int fase_morte = 6;
     private void Update()
     {
         if(vida <= 0 )
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+            fasesliberadas.Instance.reseta();
+            SceneManager.LoadScene(fase_morte);
         }
     }
     private void Awake()

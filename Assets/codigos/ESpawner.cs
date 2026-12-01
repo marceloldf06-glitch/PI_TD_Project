@@ -104,6 +104,7 @@ public class ESpawner : MonoBehaviour
         if (WaveAtual == wavemax)
         {
             fasesliberadas.Instance.completar();
+            if(fase != 2)fasesliberadas.Instance.reseta();
             SceneManager.LoadScene(fase);
         }
         else

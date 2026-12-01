@@ -23,5 +23,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Fase 3.unity
     guid: c4f12b3a0c001414cacddf94042ab64b
+  - enabled: 1
+    path: Assets/Scenes/vitoria.unity
+    guid: c559ec6dd8aa4934cbd84f7787e8ee43
+  - enabled: 1
+    path: Assets/Scenes/derrota.unity
+    guid: d1d3aba429cf38543885a932999c2a7f
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0

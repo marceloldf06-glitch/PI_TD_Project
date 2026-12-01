@@ -11027,6 +11027,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1153388588}
     - target: {fileID: 7970731687872598659, guid: 028e7d93f03ff4e49b23af726c7cf47f, type: 3}
+      propertyPath: fase_morte
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7970731687872598659, guid: 028e7d93f03ff4e49b23af726c7cf47f, type: 3}
       propertyPath: caminho.Array.size
       value: 13
       objectReference: {fileID: 0}

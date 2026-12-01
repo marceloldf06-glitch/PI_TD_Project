@@ -10119,6 +10119,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1910818874488866973, guid: 028e7d93f03ff4e49b23af726c7cf47f, type: 3}
+      propertyPath: fase
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3284354409125325156, guid: 028e7d93f03ff4e49b23af726c7cf47f, type: 3}
       propertyPath: m_Name
       value: manager
@@ -10211,6 +10215,10 @@ PrefabInstance:
       propertyPath: SP
       value: 
       objectReference: {fileID: 1153388588}
+    - target: {fileID: 7970731687872598659, guid: 028e7d93f03ff4e49b23af726c7cf47f, type: 3}
+      propertyPath: fase_morte
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 7970731687872598659, guid: 028e7d93f03ff4e49b23af726c7cf47f, type: 3}
       propertyPath: 'caminho.Array.data[0]'
       value: 

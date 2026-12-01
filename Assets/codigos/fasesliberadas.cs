@@ -24,4 +24,8 @@ public class fasesliberadas : MonoBehaviour
     {
         fasecompletada++;
     }
+    public void reseta()
+    {
+        fasecompletada = 0;
+    }
 }

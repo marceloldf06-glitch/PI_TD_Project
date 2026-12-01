@@ -11152,6 +11152,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1910818874488866973, guid: 028e7d93f03ff4e49b23af726c7cf47f, type: 3}
+      propertyPath: fase
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1910818874488866973, guid: 028e7d93f03ff4e49b23af726c7cf47f, type: 3}
       propertyPath: EPrefab.Array.size
       value: 1
       objectReference: {fileID: 0}
@@ -11251,6 +11255,10 @@ PrefabInstance:
       propertyPath: SP
       value: 
       objectReference: {fileID: 1153388588}
+    - target: {fileID: 7970731687872598659, guid: 028e7d93f03ff4e49b23af726c7cf47f, type: 3}
+      propertyPath: fase_morte
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 7970731687872598659, guid: 028e7d93f03ff4e49b23af726c7cf47f, type: 3}
       propertyPath: caminho.Array.size
       value: 7
