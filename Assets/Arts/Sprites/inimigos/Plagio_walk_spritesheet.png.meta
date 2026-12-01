@@ -372,7 +372,17 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Plagio_walk_spritesheet_0: -4406932372169990923
+      Plagio_walk_spritesheet_1: 5991493868636708179
+      Plagio_walk_spritesheet_2: 4291536778273151894
+      Plagio_walk_spritesheet_3: 8583926564285338318
+      Plagio_walk_spritesheet_4: -1535142529531297221
+      Plagio_walk_spritesheet_5: -2756975237533572842
+      Plagio_walk_spritesheet_6: 5668053401982271590
+      Plagio_walk_spritesheet_7: 6018775479487331582
+      Plagio_walk_spritesheet_8: -986409854067052508
+      Plagio_walk_spritesheet_9: 550258060398450770
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

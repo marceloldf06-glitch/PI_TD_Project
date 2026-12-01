@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 319454152465579316}
   - component: {fileID: 6936765674404273943}
-  - component: {fileID: 2512886692196502586}
+  - component: {fileID: 284378447211011122}
   m_Layer: 3
   m_Name: Triangle
   m_TagString: Untagged
@@ -76,18 +76,18 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 8218650306560135516, guid: ca3843657c34ee841aeaa67bf9abc20e, type: 3}
+  m_Sprite: {fileID: 7839354275754225669, guid: e4fdba308df3db949bd45f86039b33eb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.31, y: 0.44}
+  m_Size: {x: 0.37, y: 0.6}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!95 &2512886692196502586
+--- !u!95 &284378447211011122
 Animator:
   serializedVersion: 7
   m_ObjectHideFlags: 0
@@ -97,7 +97,7 @@ Animator:
   m_GameObject: {fileID: 4956606271339414826}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: d5f2421906a58e449986373b91566439, type: 2}
+  m_Controller: {fileID: 9100000, guid: ceb60148155c7e6449d59ba98b88de1e, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -162,7 +162,7 @@ MonoBehaviour:
   PrefabBala: {fileID: 6397345047072454464, guid: 77b4ed0303837464fada688322ba25df, type: 3}
   PontaDaArma: {fileID: 319454152465579316}
   btnperso: {fileID: 0}
-  Anim: {fileID: 2512886692196502586}
+  Anim: {fileID: 284378447211011122}
   Levels:
   - velAttk: 1.4
     Dano: 10
@@ -210,7 +210,7 @@ MonoBehaviour:
     dotDur: 0
   velRotacao: 200
   numperso: 0
-  imgperso: {fileID: 8218650306560135516, guid: ca3843657c34ee841aeaa67bf9abc20e, type: 3}
+  imgperso: {fileID: 7839354275754225669, guid: e4fdba308df3db949bd45f86039b33eb, type: 3}
   nome: Serena
   lvl: 0
 --- !u!61 &7794826451414741407

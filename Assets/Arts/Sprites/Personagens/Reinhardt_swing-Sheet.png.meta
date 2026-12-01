@@ -348,7 +348,16 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Reinhardt_swing-Sheet_0: 977213633596505719
+      Reinhardt_swing-Sheet_1: -34018700570393882
+      Reinhardt_swing-Sheet_2: 6482877309936621844
+      Reinhardt_swing-Sheet_3: 4421229885393182067
+      Reinhardt_swing-Sheet_4: 2525372044782277584
+      Reinhardt_swing-Sheet_5: 4555596395763232786
+      Reinhardt_swing-Sheet_6: -167737774649136160
+      Reinhardt_swing-Sheet_7: 2344145331193796524
+      Reinhardt_swing-Sheet_8: -6388189838176023847
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

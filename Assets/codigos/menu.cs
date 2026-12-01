@@ -252,7 +252,7 @@ public class menu : MonoBehaviour
                     valoratualbau += 500;
                 }
                 valorBau.text = "Preco : " + valoratualbau.ToString();
-            Debug.Log("3");
+            
         }
     }
 }

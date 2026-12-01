@@ -156,7 +156,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Projetil Rein_0: 4602189971562585079
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
