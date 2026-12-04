@@ -1,7 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
-using UnityEngine;
 using TMPro;
+using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class TextAnim : MonoBehaviour
 {
@@ -11,6 +12,7 @@ public class TextAnim : MonoBehaviour
     [SerializeField] float tempoEntreCaracteres;
     [SerializeField] float tempoEntrePalavras;
     public string[] textos;
+    public int fase = -1;
     int i = 0;
     // Start is called before the first frame update
     void Start()
@@ -23,6 +25,10 @@ public class TextAnim : MonoBehaviour
         {
         txtpro.text = textos[i];
             StartCoroutine(TextoVisivel());
+        } else
+        {
+            if (fase == -1) return;
+            SceneManager.LoadScene(fase);
         }
     }
     // Update is called once per frame
